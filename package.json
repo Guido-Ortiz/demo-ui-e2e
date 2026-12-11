@@ -8,7 +8,7 @@
     "test:example": "playwright test tests/example.spec.ts",
     "test:example:chromium": "playwright test tests/example.spec.ts --project=chromium",
     "test:example:ui": "playwright test tests/example.spec.ts --project=chromium --ui",
-    "test:example:headed": "playwright test tests/auth/login.spec.ts --project=chromium --headed",
+    "test:example:headed": "playwright test tests/e2e/cart.spec.ts --project=chromium --headed",
     "test:qa": "cross-env TEST_ENV=qa playwright test",
     "test:staging": "cross-env TEST_ENV=staging playwright test"
   },

@@ -12,6 +12,10 @@ export class HomePage {
         return this.page.getByTestId('shopping-cart-badge');
     }
 
+    protected get cartLink() {
+        return this.page.getByTestId('shopping-cart-link');
+    }
+
     async getTitle(): Promise<string> {
         return (await this.title.textContent()) ?? '';
     }
@@ -25,6 +29,11 @@ export class HomePage {
     @step('Add product to cart')
     async addProductToCart(productSlug: string): Promise<void> {
         await this.page.getByTestId(`add-to-cart-${productSlug}`).click();
+    }
+
+    @step('Open the cart')
+    async clickCart(): Promise<void> {
+        await this.cartLink.click();
     }
 
     @step('Assert the products page is displayed')
