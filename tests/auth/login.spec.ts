@@ -21,7 +21,7 @@ test.describe('Login', () => {
     await loginPage.setPassword(credentials.password);
     await loginPage.clickLogin();
 
-    await loginPage.assertErrorMessage('Epic sadface: SorryXXXXXXXX, this user has been locked out.');
+    await loginPage.assertErrorMessage('Epic sadface: Sorry, this user has been locked out.');
     await loginPage.assertUserIsNotLoggedIn();
   });
 
