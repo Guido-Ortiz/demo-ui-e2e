@@ -2,6 +2,12 @@ name: Playwright Tests
 on:
   pull_request:
     branches: [ main, master ]
+  workflow_call:
+    secrets:
+      USER_NAME:
+        required: true
+      USER_PASSWORD:
+        required: true
 jobs:
   test:
     timeout-minutes: 60
